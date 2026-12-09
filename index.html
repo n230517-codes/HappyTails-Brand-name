@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HappyTails | Happiness Begins With Happy Paws</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header and Navigation -->
+
+    <header>
+        <nav class="navbar">
+
+            <a href="#home" class="logo">🐾 HappyTails</a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="themeBtn" aria-label="Toggle theme">🌙</button>
+                <span id="cartCount">Cart (0)</span>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- Hero Section -->
+
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <p class="tag">WELCOME TO HAPPytAILS</p>
+
+                <h1>Love, Care & Happiness<br>For Every Paw.</h1>
+
+                <p id="greeting"></p>
+
+                <p>
+                    Discover quality pet food, adorable toys
+                    and everyday essentials for your furry friends.
+                </p>
+
+                <a href="#products" class="btn">Explore Products →</a>
+
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=900"
+                    alt="Two happy dogs enjoying their day">
+            </div>
+
+        </section>
+
+
+        <!-- About Section -->
+
+        <section id="about" class="section about">
+
+            <p class="tag">ABOUT US</p>
+
+            <h2>Welcome to HappyTails</h2>
+
+            <p>
+                HappyTails is an online pet store created
+                for people who love their pets.
+                We offer quality products that make
+                every pet's life happier and healthier.
+                From tasty treats to playful toys,
+                we have something special for every paw.
+            </p>
+
+            <div class="about-details">
+
+                <div>
+                    <h3>Why Choose Us?</h3>
+
+                    <ul>
+                        <li>Quality pet products</li>
+                        <li>Affordable prices</li>
+                        <li>Products for dogs and cats</li>
+                        <li>Wide range of collections</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>How It Works</h3>
+
+                    <ol>
+                        <li>Explore our products</li>
+                        <li>Select your favourite items</li>
+                        <li>Add products to your cart</li>
+                        <li>Send your order enquiry</li>
+                    </ol>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Products Section -->
+
+        <section id="products" class="section products">
+
+            <p class="tag">OUR COLLECTION</p>
+
+            <h2>Shop For Your Furry Friends</h2>
+
+            <p class="section-description">
+                Everything your pets need, with love and care.
+            </p>
+
+            <div id="productList" class="product-grid">
+                <!-- Product cards are generated using JavaScript -->
+            </div>
+
+            <p id="cartMessage" aria-live="polite"></p>
+
+        </section>
+
+
+        <!-- Pricing Section -->
+
+        <section id="pricing" class="section pricing">
+
+            <p class="tag">PRICE LIST</p>
+
+            <h2>Our Affordable Prices</h2>
+
+            <table>
+
+                <caption>HappyTails Product Price List</caption>
+
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Category</th>
+                        <th>Price</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Premium Dog Food</td>
+                        <td>Food</td>
+                        <td>₹499</td>
+                    </tr>
+
+                    <tr>
+                        <td>Cat Food Pack</td>
+                        <td>Food</td>
+                        <td>₹299</td>
+                    </tr>
+
+                    <tr>
+                        <td>Pet Toy Set</td>
+                        <td>Toys</td>
+                        <td>₹199</td>
+                    </tr>
+
+                    <tr>
+                        <td>Comfort Pet Bed</td>
+                        <td>Accessories</td>
+                        <td>₹699</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <!-- Find Us Section -->
+
+        <section id="findus" class="section findus">
+
+            <p class="tag">FIND US</p>
+
+            <h2>We Are Here For Every Paw</h2>
+
+            <p>
+                Connect with HappyTails and explore
+                our collection for your lovely pets.
+            </p>
+
+            <iframe
+                src="https://www.google.com/maps?q=India&output=embed"
+                title="HappyTails location map"
+                width="100%"
+                height="300"
+                loading="lazy">
+            </iframe>
+
+        </section>
+
+
+        <!-- Contact Section -->
+
+        <section id="contact" class="section contact">
+
+            <p class="tag">CONTACT US</p>
+
+            <h2>Let's Talk About Your Pets!</h2>
+
+            <p>
+                Have questions about our products?
+                Send us an enquiry. We would love to hear from you.
+            </p>
+
+            <form id="contactForm">
+
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your name"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+
+                    <textarea
+                        id="message"
+                        rows="5"
+                        placeholder="Write your message"
+                        required></textarea>
+                </div>
+
+                <button type="submit" class="btn">
+                    Send Enquiry
+                </button>
+
+                <p id="formMessage" aria-live="polite"></p>
+
+            </form>
+
+            <div class="social-links">
+
+                <p>
+                    Email:
+                    <a href="mailto:hello@happytails.com">
+                        hello@happytails.com
+                    </a>
+                </p>
+
+                <a href="https://www.instagram.com/"
+                   class="external-link"
+                   target="_blank"
+                   rel="noopener noreferrer">Instagram</a>
+
+                <a href="https://www.linkedin.com/"
+                   class="external-link"
+                   target="_blank"
+                   rel="noopener noreferrer">LinkedIn</a>
+
+                <a href="https://github.com/"
+                   class="external-link"
+                   target="_blank"
+                   rel="noopener noreferrer">GitHub</a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <h2>🐾 HappyTails</h2>
+
+        <p>Happiness Begins With Happy Paws.</p>
+
+        <p>
+            Copyright © <span id="year"></span>
+            HappyTails. All Rights Reserved.
+        </p>
+
+        <a href="#home">Back to Home ↑</a>
+
+    </footer>
+
+
+    <!-- Back To Top Button -->
+
+    <button id="topBtn" aria-label="Back to top">↑</button>
+
+</body>
+</html>
